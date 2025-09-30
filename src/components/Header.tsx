@@ -59,7 +59,7 @@ export default function Header() {
                 href="/comprar"
                 className="relative px-6 py-2 text-sm font-light text-white border border-white/20 hover:bg-white hover:text-champion-dark transition-all duration-300"
               >
-                Comprar
+                Em breve
               </Link>
             </li>
           </ul>

@@ -23,7 +23,7 @@ export default function Footer() {
             </li>
             <li>
               <Link href="/comprar" className="text-champion-gray/60 hover:text-white transition-colors">
-                Comprar
+                Em breve
               </Link>
             </li>
           </ul>

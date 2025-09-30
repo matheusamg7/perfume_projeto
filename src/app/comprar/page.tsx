@@ -43,9 +43,9 @@ export default function ComprarPage() {
 
             {/* Preço */}
             <div className="space-y-3 py-8 border-y border-white/10">
-              <p className="text-5xl font-light text-white">R$ 200,00</p>
+              <p className="text-5xl font-light text-white">R$ 199,90</p>
               <p className="text-sm text-champion-gray/50 font-light tracking-wide">
-                Lançamento na Copa do Mundo 2026
+                Valor na data de lançamento - Copa 2026
               </p>
             </div>
 
